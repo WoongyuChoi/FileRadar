@@ -1,0 +1,24 @@
+﻿{
+  "version": 1,
+  "settings": {
+    "general": {
+      "exclude_dirs": ".git,target,build,node_modules,dist,.gradle,.idea,.vscode",
+      "include_exts": "java,kt,kts,groovy,scala,xml,yml,yaml,properties,gradle,md,txt,json,sql,js,jsx,ts,tsx,py,sh,bash,zsh,bat,cmd,ps1,html,css,scss,sass,less,env,ini,conf,cfg,toml,proto,graphql,gql",
+      "max_file_size_mb": 10,
+      "context_lines": 10,
+      "encoding_candidates": "utf-8, utf-8-sig, cp949, euc-kr, latin-1"
+    }
+  },
+  "ui": {
+    "root_path": "",
+    "include_exts": "java,kt,kts,groovy,scala,xml,yml,yaml,properties,gradle,md,txt,json,sql,js,jsx,ts,tsx,py,sh,bash,zsh,bat,cmd,ps1,html,css,scss,sass,less,env,ini,conf,cfg,toml,proto,graphql,gql",
+    "exclude_dirs": ".git,target,build,node_modules,dist,.gradle,.idea,.vscode",
+    "max_size_mb": "10",
+    "keyword": "",
+    "case_insensitive": true,
+    "regex": false,
+    "whole_word": false,
+    "include_hidden": false,
+    "context_lines": "10"
+  }
+}
